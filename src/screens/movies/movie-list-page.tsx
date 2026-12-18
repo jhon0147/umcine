@@ -21,7 +21,7 @@ export function MovieListPage() {
     <main className="flex-1 bg-[#f6f8fb] px-4 pt-8 pb-18 sm:px-6">
       <section className="mx-auto max-w-320" aria-labelledby="movie-list-title">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-          <h1 className="text-3xl font-extrabold tracking-[-0.04em] text-slate-900" id="movie-list-title">인기 영화</h1>
+          <h1 className="text-3xl font-extrabold tracking-[-0.04em] text-slate-900" id="movie-list-title">지금 인기 있는 영화</h1>
           {result && <p className="text-sm text-slate-500">{result.page}페이지 · 총 {result.totalResults.toLocaleString()}편</p>}
         </div>
         {moviesQuery.isPending ? (
